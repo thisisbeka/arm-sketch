@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" width="1040" height="540">
+<title>Arm Sketch • Два решения</title>
+<rect width="1040" height="540" rx="20" fill="#fbf9f5"/>
+<rect x="545" width="495" height="540" rx="20" fill="#142a38"/>
+<circle cx="275" cy="270" r="210" fill="#dcece6" stroke="#689688" stroke-width="1.5"/>
+<circle cx="275" cy="270" r="30.000" fill="#fbf9f5" stroke="#689688" stroke-dasharray="4 4"/>
+<g stroke="#86a1a5" stroke-dasharray="4 6">
+<path d="M40 270H510 M275 38V502"/>
+<circle cx="275" cy="270" r="105" fill="none"/>
+</g>
+<g font-family="sans-serif" fill="#153446" font-size="17">
+<text x="506" y="258">X</text><text x="285" y="39">Y</text>
+<text x="34" y="40" font-size="14" letter-spacing="2">ARM SKETCH</text>
+<path d="M275 270L394.746 277.807L375.000 190.000" fill="none" stroke="#1d56bf" stroke-width="8" stroke-linecap="round"/><circle cx="394.746" cy="277.807" r="8" fill="white" stroke="#1d56bf" stroke-width="4"/>
+<path d="M275 270L293.669 151.461L375.000 190.000" fill="none" stroke="#d15522" stroke-width="8" stroke-linecap="round"/><circle cx="293.669" cy="151.461" r="8" fill="white" stroke="#d15522" stroke-width="4"/>
+<circle cx="275" cy="270" r="10" stroke="white" stroke-width="2" fill="#142a38"/>
+<circle cx="375.000" cy="190.000" r="8" fill="#fff" stroke="#142a38" stroke-width="4"/>
+<path d="M361.000 190.000h28M375.000 176.000v28" stroke="#142a38" stroke-width="2"/>
+<text x="34" y="513" font-size="16">Рабочая зона   ·   30 … 210 мм</text>
+<g fill="#f2f6f9">
+<text x="580" y="60" font-size="25" font-weight="bold">Два решения</text>
+<text x="580" y="111" fill="#9ccfc5">Звенья</text>
+<text x="714" y="111">120 мм   +   90 мм</text>
+<text x="580" y="150" fill="#9ccfc5">Цель X, Y</text>
+<text x="714" y="150">100, 80 мм</text>
+<path d="M580 190H996M580 420H996" stroke="#456171"/>
+<text x="650" y="233" fill="#9ccfc5">Плечо θ₁</text>
+<text x="825" y="233" fill="#9ccfc5">Локоть θ₂</text>
+<circle cx="596" cy="284" r="11" fill="#1d56bf" stroke="#fff"/><text x="650" y="292" font-size="26">-3.73°</text><text x="825" y="292" font-size="26">106.40°</text>
+<circle cx="596" cy="356" r="11" fill="#d15522" stroke="#fff"/><text x="650" y="364" font-size="26">81.05°</text><text x="825" y="364" font-size="26">-106.40°</text>
+<text x="580" y="475" font-size="16" fill="#bccecf">Угол локтя отсчитывается от первого звена.</text></g></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Arm Sketch</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#112d3a" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#59e2c5" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#e5fffa" letter-spacing="3">ROBOTICS  /  2D</text>
+<text x="51" y="157" font-size="81" font-weight="700" fill="#e5fffa" letter-spacing="-2">Arm Sketch</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#e5fffa" letter-spacing="2">PYTHON</text>
+<g transform="translate(752 0)"><path d="M26 207H410M80 24V231" fill="none" stroke="#e5fffa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/><path d="M80 207L240 180L293 64" fill="none" stroke="#e5fffa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/><path d="M80 207L165 60L293 64" fill="none" stroke="#59e2c5" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M120 207A40 40 0 0 0 100 172" fill="none" stroke="#e5fffa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M119 33A184 184 0 0 1 354 197" fill="none" stroke="#e5fffa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/><circle cx="80" cy="207" r="22" fill="#e5fffa" opacity="1"/><circle cx="80" cy="207" r="10" fill="#112d3a" opacity="1"/><circle cx="165" cy="60" r="22" fill="#e5fffa" opacity="1"/><circle cx="165" cy="60" r="10" fill="#112d3a" opacity="1"/><circle cx="293" cy="64" r="22" fill="#e5fffa" opacity="1"/><circle cx="293" cy="64" r="10" fill="#112d3a" opacity="1"/><circle cx="240" cy="180" r="11" fill="#e5fffa" opacity="0.4"/></g>
+</g></svg>
